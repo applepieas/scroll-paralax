@@ -30,14 +30,14 @@ p {
 .container {
   position: fixed;
   width: 100%;
-  height: 100svh;
+  height: 100vh;
   overflow: hidden;
 }
 
 .project {
   position: absolute;
   width: 100%;
-  height: 100svh;
+  height: 100vh;
   will-change: transform;
   overflow: hidden;
 }
